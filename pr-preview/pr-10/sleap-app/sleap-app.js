@@ -1,1 +1,1 @@
-import{bb as a,bc as b}from"./assets/skia-canvas-CvdEW9V1.js";export{a as mountSleapApp,b as version};
+import{cu as a,cv as e}from"./assets/skia-canvas-Dymn1pM6.js";export{a as mountSleapApp,e as version};
